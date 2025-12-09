@@ -13,3 +13,6 @@ bld/
 [Ll]ogs/
 
 .vs/
+
+!packages/
+!packages/**
